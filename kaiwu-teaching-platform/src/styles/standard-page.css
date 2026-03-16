@@ -1,0 +1,203 @@
+/* 标准页面样式系统
+ * 所有列表页面自动应用这些样式
+ */
+
+/* 页面容器 */
+.standard-page-container {
+  padding: 24px;
+  animation: fadeIn 0.5s ease-out;
+}
+
+/* 背景装饰 */
+.standard-page-bg {
+  position: relative;
+}
+
+.standard-page-bg::before {
+  content: '';
+  position: absolute;
+  top: -20px;
+  left: -20px;
+  right: -20px;
+  bottom: -20px;
+  pointer-events: none;
+  z-index: 0;
+}
+
+/* 统计卡片样式 */
+.stat-card {
+  border-radius: 16px !important;
+  transition: all 0.5s cubic-bezier(0.23, 1, 0.32, 1) !important;
+  cursor: pointer;
+  position: relative;
+  overflow: hidden;
+}
+
+.stat-card:hover {
+  transform: translateY(-4px);
+}
+
+.stat-card .ant-card-body {
+  padding: 20px !important;
+}
+
+.stat-glow-border {
+  position: absolute;
+  top: 0;
+  left: 10%;
+  right: 10%;
+  height: 1px;
+  transition: opacity 0.3s ease;
+}
+
+/* 表格行悬停效果 */
+.custom-table-row {
+  transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+  cursor: pointer;
+}
+
+.custom-table-row:hover {
+  border-left: 3px solid #6366F1;
+}
+
+/* 暗色主题表格行 */
+[data-theme='dark'] .custom-table-row:hover {
+  background: linear-gradient(90deg, rgba(99, 102, 241, 0.25) 0%, rgba(99, 102, 241, 0.08) 50%, transparent 100%) !important;
+}
+
+/* 亮色主题表格行 */
+[data-theme='light'] .custom-table-row:hover {
+  background: linear-gradient(90deg, rgba(99, 102, 241, 0.12) 0%, rgba(99, 102, 241, 0.03) 50%, transparent 100%) !important;
+}
+
+/* 表格头部样式 */
+.ant-table-thead > tr > th {
+  font-weight: 600 !important;
+}
+
+/* 分页样式 */
+.ant-pagination-item {
+  border-radius: 8px !important;
+  transition: all 0.3s ease !important;
+}
+
+.ant-pagination-item-active {
+  background: linear-gradient(135deg, #6366F1 0%, #8B5CF6 100%) !important;
+  border: none !important;
+}
+
+.ant-pagination-item-active a {
+  color: #fff !important;
+}
+
+/* 按钮样式 */
+.glow-button-primary {
+  background: linear-gradient(135deg, #6366F1 0%, #8B5CF6 100%) !important;
+  border: none !important;
+  box-shadow: 0 4px 14px rgba(99, 102, 241, 0.4) !important;
+  transition: all 0.3s ease !important;
+}
+
+.glow-button-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(99, 102, 241, 0.5) !important;
+}
+
+/* 卡片样式 */
+.standard-card {
+  border-radius: 16px !important;
+  transition: all 0.3s ease;
+}
+
+.standard-card:hover {
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.12);
+}
+
+/* 筛选模块样式 */
+.filter-section {
+  border-radius: 16px;
+  overflow: hidden;
+}
+
+.filter-section-header {
+  padding: 16px 20px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* 输入框样式 */
+.standard-input {
+  border-radius: 10px !important;
+  transition: all 0.3s ease;
+}
+
+.standard-input:focus {
+  border-color: #6366F1 !important;
+  box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.1) !important;
+}
+
+/* 选择器样式 */
+.standard-select .ant-select-selector {
+  border-radius: 10px !important;
+}
+
+/* 模态框样式 */
+.standard-modal .ant-modal-content {
+  border-radius: 16px !important;
+}
+
+.standard-modal .ant-modal-header {
+  border-radius: 16px 16px 0 0 !important;
+}
+
+/* 动画 */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+/* 序号样式 */
+.table-index {
+  font-weight: 600;
+  font-size: 14px;
+}
+
+/* 状态标签样式 */
+.status-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+/* 操作按钮样式 */
+.action-button {
+  width: 32px;
+  height: 32px;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+
+.action-button:hover {
+  background: rgba(99, 102, 241, 0.1);
+}
